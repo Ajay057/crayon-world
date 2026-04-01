@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <path id="body" d="M20,80 Q50,95 80,80 Q90,50 80,20 Q50,5 20,20 Q10,50 20,80 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Left Ear -->
+  <path id="left_ear" d="M25,25 L15,5 L40,15 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Right Ear -->
+  <path id="right_ear" d="M75,25 L85,5 L60,15 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Left Eye -->
+  <circle id="left_eye" cx="35" cy="40" r="5" fill="white" stroke="black" stroke-width="1"/>
+  <circle id="left_pupil" cx="35" cy="40" r="2" fill="black"/>
+  <!-- Right Eye -->
+  <circle id="right_eye" cx="65" cy="40" r="5" fill="white" stroke="black" stroke-width="1"/>
+  <circle id="right_pupil" cx="65" cy="40" r="2" fill="black"/>
+  <!-- Nose -->
+  <path id="nose" d="M45,55 L55,55 L50,60 Z" fill="white" stroke="black" stroke-width="1"/>
+</svg>

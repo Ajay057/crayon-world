@@ -1,0 +1,12 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <path id="body" d="M10,60 L20,40 L60,40 L80,60 L90,60 L90,80 L10,80 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Window -->
+  <path id="window" d="M25,45 L55,45 L55,55 L20,55 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Wheel Left -->
+  <circle id="wheel_left" cx="25" cy="80" r="10" fill="white" stroke="black" stroke-width="2"/>
+  <circle id="wheel_left_inner" cx="25" cy="80" r="4" fill="black"/>
+  <!-- Wheel Right -->
+  <circle id="wheel_right" cx="70" cy="80" r="10" fill="white" stroke="black" stroke-width="2"/>
+  <circle id="wheel_right_inner" cx="70" cy="80" r="4" fill="black"/>
+</svg>
