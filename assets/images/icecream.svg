@@ -1,0 +1,35 @@
+<svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- CONE (ROUNDED V-SHAPE) -->
+  <path id="cone" d="M28,82 L50,145 Q50,148 50,145 L72,82 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+  
+  <!-- CORRECTED DIAMOND PATTERN -->
+  <!-- Diagonal lines from top-left to bottom-right -->
+  <line x1="32" y1="90" x2="52" y2="135" stroke="black" stroke-width="2"/>
+  <line x1="42" y1="82" x2="62" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="58" y1="82" x2="68" y2="100" stroke="black" stroke-width="2"/>
+  
+  <!-- Diagonal lines from top-right to bottom-left -->
+  <line x1="68" y1="90" x2="48" y2="135" stroke="black" stroke-width="2"/>
+  <line x1="58" y1="82" x2="38" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="42" y1="82" x2="32" y2="100" stroke="black" stroke-width="2"/>
+
+  <!-- THE SCOOP (KAWAII STYLE) -->
+  <path id="scoop" d="
+    M50,82 
+    Q40,90 30,82 
+    Q18,80 18,65 
+    Q18,50 30,45 
+    Q35,35 44,28 
+    Q38,15 55,20 
+    Q65,25 60,38 
+    Q70,42 75,50 
+    Q82,65 82,75 
+    Q82,85 70,82 
+    Q60,90 50,82 Z"
+    fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- KAWAII FACE -->
+  <circle id="eye_l" cx="40" cy="58" r="4.5" fill="black"/>
+  <circle id="eye_r" cx="60" cy="58" r="4.5" fill="black"/>
+  <path id="smile" d="M46,68 Q50,74 54,68" fill="none" stroke="black" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

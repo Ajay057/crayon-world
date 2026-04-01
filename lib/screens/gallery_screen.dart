@@ -2,17 +2,28 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/coloring_state.dart';
 import 'game_screen.dart';
+import 'masterpiece_screen.dart';
 
 class GalleryScreen extends StatelessWidget {
   final List<Map<String, String>> levels = [
     {'name': 'Happy Cat', 'asset': 'assets/images/cat.svg'},
     {'name': 'Shining Sun', 'asset': 'assets/images/sun.svg'},
     {'name': 'Cozy House', 'asset': 'assets/images/house.svg'},
-    {'name': 'Giant Apple', 'asset': 'assets/images/apple.svg'},
-    {'name': 'Magic Tree', 'asset': 'assets/images/tree.svg'},
+    {'name': 'Tasty Apple', 'asset': 'assets/images/apple.svg'},
+    {'name': 'Christmas Tree', 'asset': 'assets/images/tree.svg'},
     {'name': 'Fast Car', 'asset': 'assets/images/car.svg'},
     {'name': 'Space Rocket', 'asset': 'assets/images/rocket.svg'},
     {'name': 'Butterfly', 'asset': 'assets/images/butterfly.svg'},
+    {'name': 'Yummy Pizza', 'asset': 'assets/images/pizza.svg'},
+    {'name': 'Ice Cream', 'asset': 'assets/images/icecream.svg'},
+    {'name': 'Birthday Cake', 'asset': 'assets/images/cake.svg'},
+    {'name': 'Sailing Boat', 'asset': 'assets/images/boat.svg'},
+    {'name': 'Pretty Flower', 'asset': 'assets/images/flower.svg'},
+    {'name': 'Shiny Star', 'asset': 'assets/images/star.svg'},
+    {'name': 'Crescent Moon', 'asset': 'assets/images/moon.svg'},
+    {'name': 'Balloon', 'asset': 'assets/images/balloon.svg'},
+    {'name': 'Football', 'asset': 'assets/images/football.svg'},
+    {'name': 'Guitar', 'asset': 'assets/images/guitar.svg'},
   ];
 
   GalleryScreen({super.key});
@@ -26,6 +37,17 @@ class GalleryScreen extends StatelessWidget {
         backgroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.collections, color: Colors.orange),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const MasterpieceScreen()),
+              );
+            },
+          ),
+        ],
       ),
       body: Padding(
         padding: const EdgeInsets.all(20.0),

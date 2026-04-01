@@ -1,12 +1,20 @@
 <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <!-- Body -->
-  <path id="body" d="M48,80 Q50,90 52,80 L52,20 Q50,10 48,20 Z" fill="white" stroke="black" stroke-width="2"/>
-  <!-- Wing Left Top -->
-  <path id="wing_left_top" d="M48,40 Q10,10 10,40 Q10,70 48,50 Z" fill="white" stroke="black" stroke-width="2"/>
-  <!-- Wing Left Bottom -->
-  <path id="wing_left_bottom" d="M48,55 Q15,85 15,70 Q15,55 48,60 Z" fill="white" stroke="black" stroke-width="2"/>
-  <!-- Wing Right Top -->
-  <path id="wing_right_top" d="M52,40 Q90,10 90,40 Q90,70 52,50 Z" fill="white" stroke="black" stroke-width="2"/>
-  <!-- Wing Right Bottom -->
-  <path id="wing_right_bottom" d="M52,55 Q85,85 85,70 Q85,55 52,60 Z" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Body (Head, Thorax, Abdomen) -->
+  <circle id="head" cx="50" cy="20" r="3" fill="white" stroke="black" stroke-width="1.5"/>
+  <ellipse id="thorax" cx="50" cy="30" rx="3.5" ry="6" fill="white" stroke="black" stroke-width="1.5"/>
+  <path id="abdomen" d="M47,35 C47,35 45,70 50,85 C55,70 53,35 53,35 L47,35 Z" fill="white" stroke="black" stroke-width="1.5"/>
+  
+  <!-- Antennae (Club-shaped tips) -->
+  <path id="antenna_l" d="M48,18 Q40,5 35,8" fill="none" stroke="black" stroke-width="1"/>
+  <circle cx="35" cy="8" r="1.5" fill="black"/>
+  <path id="antenna_r" d="M52,18 Q60,5 65,8" fill="none" stroke="black" stroke-width="1"/>
+  <circle cx="65" cy="8" r="1.5" fill="black"/>
+
+  <!-- Left Wings (Forewing and Hindwing with Tail) -->
+  <path id="wing_l_top" d="M47,30 C30,10 5,15 8,45 C10,55 35,60 47,40 Z" fill="white" stroke="black" stroke-width="1.5"/>
+  <path id="wing_l_bottom" d="M47,40 C35,60 10,80 15,90 C18,95 25,95 28,85 L32,95 L40,80 C45,75 47,60 47,40 Z" fill="white" stroke="black" stroke-width="1.5"/>
+
+  <!-- Right Wings (Forewing and Hindwing with Tail) -->
+  <path id="wing_r_top" d="M53,30 C70,10 95,15 92,45 C90,55 65,60 53,40 Z" fill="white" stroke="black" stroke-width="1.5"/>
+  <path id="wing_r_bottom" d="M53,40 C65,60 90,80 85,90 C82,95 75,95 72,85 L68,95 L60,80 C55,75 53,60 53,40 Z" fill="white" stroke="black" stroke-width="1.5"/>
 </svg>

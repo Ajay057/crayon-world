@@ -1,0 +1,10 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer star -->
+  <path id="star_outer"
+    d="M50,5 L61,36 L95,36 L68,57 L79,91 L50,70 L21,91 L32,57 L5,36 L39,36 Z"
+    fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Inner star (smaller, for extra color zone) -->
+  <path id="star_inner"
+    d="M50,22 L57,42 L78,42 L62,54 L68,74 L50,62 L32,74 L38,54 L22,42 L43,42 Z"
+    fill="white" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

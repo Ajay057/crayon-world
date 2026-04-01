@@ -1,0 +1,29 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body lower bout -->
+  <path id="body_lower" d="M25,55 C15,55 10,65 10,74 C10,86 25,95 50,95 C75,95 90,86 90,74 C90,65 85,55 75,55 Z"
+    fill="white" stroke="black" stroke-width="2.5"/>
+  <!-- Body upper bout -->
+  <path id="body_upper" d="M30,38 C18,38 15,46 15,52 C15,57 18,60 25,60 L75,60 C82,60 85,57 85,52 C85,46 82,38 70,38 Z"
+    fill="white" stroke="black" stroke-width="2.5"/>
+  <!-- Waist -->
+  <rect x="33" y="55" width="34" height="8" fill="white" stroke="black" stroke-width="1.5"/>
+  <!-- Sound hole -->
+  <circle id="hole" cx="50" cy="70" r="10" fill="white" stroke="black" stroke-width="2.5"/>
+  <!-- Neck -->
+  <rect id="neck" x="43" y="10" width="14" height="32" rx="4" fill="white" stroke="black" stroke-width="2.5"/>
+  <!-- Frets -->
+  <line x1="43" y1="18" x2="57" y2="18" stroke="black" stroke-width="2"/>
+  <line x1="43" y1="25" x2="57" y2="25" stroke="black" stroke-width="2"/>
+  <line x1="43" y1="32" x2="57" y2="32" stroke="black" stroke-width="2"/>
+  <!-- Headstock -->
+  <rect id="headstock" x="40" y="4" width="20" height="10" rx="3" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Tuning pegs -->
+  <circle cx="42" cy="6" r="2.5" fill="black"/>
+  <circle cx="42" cy="12" r="2.5" fill="black"/>
+  <circle cx="58" cy="6" r="2.5" fill="black"/>
+  <circle cx="58" cy="12" r="2.5" fill="black"/>
+  <!-- Strings -->
+  <line x1="46" y1="8" x2="45" y2="88" stroke="black" stroke-width="1"/>
+  <line x1="50" y1="8" x2="50" y2="88" stroke="black" stroke-width="1"/>
+  <line x1="54" y1="8" x2="55" y2="88" stroke="black" stroke-width="1"/>
+</svg>

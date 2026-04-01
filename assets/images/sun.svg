@@ -1,11 +1,26 @@
 <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <circle id="sun_core" cx="50" cy="50" r="25" fill="white" stroke="black" stroke-width="2"/>
-  <path id="ray1" d="M50,10 L50,20" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray2" d="M50,80 L50,90" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray3" d="M10,50 L20,50" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray4" d="M80,50 L90,50" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray5" d="M22,22 L29,29" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray6" d="M71,71 L78,78" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray7" d="M22,78 L29,71" stroke="black" stroke-width="3" stroke-linecap="round"/>
-  <path id="ray8" d="M71,29 L78,22" stroke="black" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Rays (triangles around the circle) -->
+  <path id="ray_t"    d="M46,18 L50,5  L54,18 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_tr"   d="M63,25 L74,14 L67,27 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_r"    d="M76,44 L95,48 L76,52 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_br"   d="M67,63 L78,76 L63,69 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_b"    d="M54,78 L50,93 L46,78 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_bl"   d="M37,69 L22,76 L33,63 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_l"    d="M24,52 L5,48  L24,44 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <path id="ray_tl"   d="M33,27 L26,14 L37,25 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Main circle -->
+  <circle id="face" cx="50" cy="50" r="28"
+    fill="white" stroke="black" stroke-width="3"/>
+
+  <!-- Eyes -->
+  <circle id="eye_l" cx="41" cy="44" r="4" fill="black"/>
+  <circle id="eye_r" cx="59" cy="44" r="4" fill="black"/>
+
+  <!-- Smile -->
+  <path id="smile"
+    d="M38,57 Q50,68 62,57"
+    fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/>
+
 </svg>

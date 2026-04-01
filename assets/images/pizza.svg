@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Crust edge (outer) -->
+  <path id="crust" d="M8,88 L50,8 L92,88 Z"
+    fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Sauce layer -->
+  <path id="sauce" d="M16,84 L50,18 L84,84 Z"
+    fill="white" stroke="black" stroke-width="2"/>
+  <!-- Cheese layer -->
+  <path id="cheese" d="M22,80 L50,28 L78,80 Z"
+    fill="white" stroke="black" stroke-width="1.5"/>
+  <!-- Toppings -->
+  <circle id="top_1" cx="50" cy="47" r="6" fill="white" stroke="black" stroke-width="2"/>
+  <circle id="top_2" cx="37" cy="65" r="6" fill="white" stroke="black" stroke-width="2"/>
+  <circle id="top_3" cx="63" cy="65" r="6" fill="white" stroke="black" stroke-width="2"/>
+  <circle id="top_4" cx="50" cy="72" r="5" fill="white" stroke="black" stroke-width="1.5"/>
+</svg>

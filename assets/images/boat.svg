@@ -1,0 +1,26 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Hull (flat deck on top, curved bottom) -->
+  <path id="hull"
+    d="M12,62 L88,62 L82,78 Q50,92 18,78 Z"
+    fill="white" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Deck line (makes it look like a real boat) -->
+  <line x1="12" y1="62" x2="88" y2="62"
+    stroke="black" stroke-width="2"/>
+
+  <!-- Mast (from center of deck upward) -->
+  <line x1="45" y1="62" x2="45" y2="10"
+    stroke="black" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Main sail -->
+  <path id="sail_main"
+    d="M47,13 L47,60 L85,58 Z"
+    fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Small front sail -->
+  <path id="sail_front"
+    d="M43,20 L43,60 L15,55 Z"
+    fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"/>
+
+</svg>
